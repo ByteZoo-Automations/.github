@@ -6,6 +6,7 @@ Smart Home Zigbee devices that you can build yourself. Every device joins your Z
 
 | Device | Description |
 |---|---|
+| [RGB LED Stick](https://github.com/ByteZoo-Automations/rgb-led-stick) | Shows visual notifications with eight color LEDs and three light effects. |
 
 ## Build Packages
 
