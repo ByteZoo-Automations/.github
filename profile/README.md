@@ -6,6 +6,7 @@ Smart Home Zigbee devices that you can build yourself. Every device joins your Z
 
 | Device | Description |
 |---|---|
+| [Gas Sensor](https://github.com/ByteZoo-Automations/gas-sensor) | Monitors air quality or a specific gas with an MQ-series sensor. |
 | [RGB LED Stick](https://github.com/ByteZoo-Automations/rgb-led-stick) | Shows visual notifications with eight color LEDs and three light effects. |
 | [Soil Moisture Sensor](https://github.com/ByteZoo-Automations/soil-moisture-sensor) | Reports soil moisture from up to six capacitive probes. |
 | [Water Pump Control](https://github.com/ByteZoo-Automations/water-pump-control) | Controls small brushless DC pumps for plant watering. |
