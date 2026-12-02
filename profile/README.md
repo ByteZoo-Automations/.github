@@ -7,6 +7,7 @@ Smart Home Zigbee devices that you can build yourself. Every device joins your Z
 | Device | Description |
 |---|---|
 | [Button Sensor](https://github.com/ByteZoo-Automations/button-sensor) | Battery-powered handheld remote with two buttons and lights that confirm delivery. |
+| [Carbon Dioxide Sensor](https://github.com/ByteZoo-Automations/carbon-dioxide-sensor) | Measures CO2, temperature and humidity and shows a red, amber or green level. |
 | [Gas Sensor](https://github.com/ByteZoo-Automations/gas-sensor) | Monitors air quality or a specific gas with an MQ-series sensor. |
 | [RGB LED Stick](https://github.com/ByteZoo-Automations/rgb-led-stick) | Shows visual notifications with eight color LEDs and three light effects. |
 | [Soil Moisture Sensor](https://github.com/ByteZoo-Automations/soil-moisture-sensor) | Reports soil moisture from up to six capacitive probes. |
